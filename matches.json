@@ -646,5 +646,29 @@
     "absences_impact": "NONE",
     "absences": [],
     "value_bets": []
+  },
+  {
+    "match": "Leeds United FC vs Everton FC",
+    "league": "Premier League",
+    "country": "England",
+    "date": "Vendredi 1 Jan à 21h00",
+    "utc_date": "2027-01-01T20:00:00Z",
+    "xG_home": 1.85,
+    "xG_away": 0.68,
+    "xGA_home": 0.5,
+    "xGA_away": 1.67,
+    "clean_sheet_home": 50.0,
+    "clean_sheet_away": 22.2,
+    "fail_to_score_home": 12.5,
+    "fail_to_score_away": 33.3,
+    "btts_no_signal": false,
+    "prob_1": 0.6039,
+    "prob_N": 0.2349,
+    "prob_2": 0.1612,
+    "prob_over_25": 0.4845,
+    "prob_btts": 0.458,
+    "absences_impact": "NONE",
+    "absences": [],
+    "value_bets": []
   }
 ]
