@@ -1438,5 +1438,29 @@
     "absences_impact": "NONE",
     "absences": [],
     "value_bets": []
+  },
+  {
+    "match": "US Sassuolo Calcio vs Udinese Calcio",
+    "league": "Serie A",
+    "country": "Italy",
+    "date": "Jeudi 7 Jan à 18h30",
+    "utc_date": "2027-01-07T17:30:00Z",
+    "xG_home": 1.7,
+    "xG_away": 1.45,
+    "xGA_home": 2.12,
+    "xGA_away": 2.0,
+    "clean_sheet_home": 12.5,
+    "clean_sheet_away": 25.0,
+    "fail_to_score_home": 25.0,
+    "fail_to_score_away": 25.0,
+    "btts_no_signal": false,
+    "prob_1": 0.4304,
+    "prob_N": 0.2531,
+    "prob_2": 0.3164,
+    "prob_over_25": 0.587,
+    "prob_btts": 0.6146,
+    "absences_impact": "NONE",
+    "absences": [],
+    "value_bets": []
   }
 ]
